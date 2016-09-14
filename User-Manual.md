@@ -3,14 +3,14 @@
 Welcome to the PaperValidator, an open-source statistics validation tool released under the [MIT License](https://github.com/manuelroesch/PaperValidator/blob/master/LICENSE.md)
 . This README file is structured as follows:
 
-* [Overview](https://github.com/manuelroesch/PaperValidator#overview)
-* [Installation Guide](https://github.com/manuelroesch/PaperValidator#installation-guide)
-* [Functionality](https://github.com/manuelroesch/PaperValidator#functionality)
-  * [Technical Details](https://github.com/manuelroesch/PaperValidator#technical-details)
-  * [Functionality Overview](https://github.com/manuelroesch/PaperValidator#functionality-overview)
-  * [Functionality for Authors](https://github.com/manuelroesch/PaperValidator#functionality-for-authors)
-  * [Functionality for a Conference Chair](https://github.com/manuelroesch/PaperValidator#functionality-for-a-conference-chair)
-* [Frequently Asked Questions](https://github.com/manuelroesch/PaperValidator#frequently-asked-questions)
+* [Overview](https://github.com/manuelroesch/PaperValidator/wiki/PaperValidator#overview)
+* [Installation Guide](https://github.com/manuelroesch/PaperValidator/wiki/PaperValidator#installation-guide)
+* [Functionality](https://github.com/manuelroesch/PaperValidator/wiki/PaperValidator#functionality)
+  * [Technical Details](https://github.com/manuelroesch/PaperValidator/wiki/PaperValidator#technical-details)
+  * [Functionality Overview](https://github.com/manuelroesch/PaperValidator/wiki/PaperValidator#functionality-overview)
+  * [Functionality for Authors](https://github.com/manuelroesch/PaperValidator/wiki/PaperValidator#functionality-for-authors)
+  * [Functionality for a Conference Chair](https://github.com/manuelroesch/PaperValidator/wiki/PaperValidator#functionality-for-a-conference-chair)
+* [Frequently Asked Questions](https://github.com/manuelroesch/PaperValidator/wiki/PaperValidator#frequently-asked-questions)
 
 ## Overview
 
